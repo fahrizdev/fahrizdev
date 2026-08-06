@@ -1,0 +1,26 @@
+name: Profile health
+
+on:
+  push:
+    paths:
+      - README.md
+      - .github/workflows/profile-health.yml
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    name: Check README links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+      - name: Validate links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress README.md
+          fail: true
