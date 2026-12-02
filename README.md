@@ -1,39 +1,26 @@
-<div align="center">
+# Fares Solomon
 
-# Fahriz
+Building [Attic](https://attic-site.vercel.app) in public.
 
-**Building practical web products and learning in public.**
+## Building
 
-[![Profile checks](https://github.com/fahrizdev/fahrizdev/actions/workflows/profile-health.yml/badge.svg)](https://github.com/fahrizdev/fahrizdev/actions/workflows/profile-health.yml)
-![Profile views](https://komarev.com/ghpvc/?username=fahrizdev&style=flat-square&color=2563eb)
+- **Attic.** An OpenAI-compatible proxy that keeps an answer going when a model dies mid-stream. The cheap model goes first, a stronger one takes over on the same connection. Mac beta ships Dec 4.
+- **AI agents write most of my code.** I decide what gets built and what ships.
+- **Everything is public.** Daily build log on Instagram, TikTok, X and LinkedIn.
 
-</div>
+## Projects
 
-## Currently building
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [attic](https://github.com/fahrizdev/attic) | Model failover and step routing behind one OpenAI-compatible endpoint | TypeScript, Bun, Hono, SQLite |
+| [cue-macos](https://github.com/fahrizdev/cue-macos) | Hold Fn, show a gesture, control your Mac | Swift |
+| [accesslens](https://github.com/fahrizdev/accesslens) | Turns accessibility barriers into civic action, built for the Congressional App Challenge | TypeScript |
+| [Mutorials](https://github.com/fahrizdev/Mutorials) | Free open-source science trainer. I run marketing. | EJS |
 
-### [Scalar / ApexMath](https://github.com/fahrizdev/ApexMath)
+## Stack
 
-An adaptive math-learning platform spanning arithmetic through Calculus II. It combines a diagnostic engine, 93 structured lessons, topic-level mastery tracking, daily practice, study tools, and persistent user progress.
+TypeScript, Bun, Hono, Swift, SQLite, Vercel, Claude Code
 
-`JavaScript` · `Node.js` · `Express` · `PostgreSQL` · `KaTeX`
+## Follow along
 
-## Engineering focus
-
-- Full-stack web applications with useful, focused product experiences
-- Backend APIs, authentication, persistence, and data-driven features
-- Iterative shipping with readable documentation and automated checks
-- Currently deepening testing, system design, and production deployment skills
-
-## Selected work
-
-| Project | What it demonstrates | Status |
-|---|---|---|
-| [Scalar / ApexMath](https://github.com/fahrizdev/ApexMath) | Adaptive learning logic, full-stack architecture, PostgreSQL persistence, and a substantial content system | Active prototype |
-
-## Toolbox
-
-`HTML` `CSS` `JavaScript` `Node.js` `Express` `PostgreSQL` `GitHub Actions`
-
----
-
-<sub>This profile is intentionally project-first: shipped work, clear documentation, and steady improvements.</sub>
+- Attic waitlist: [attic-site.vercel.app](https://attic-site.vercel.app)
